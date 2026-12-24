@@ -20,7 +20,7 @@ Hayır, yüksek güven skoru sonucun kesinlikle doğru olduğunu göstermez. Mod
 
 Eğitim verilerinin doğruluğu kontrol edilmeli ve hatalı ya da eksik kayıtlar düzeltilmelidir. Model eğitilirken aşırı öğrenme (*overfitting*) ve yetersiz öğrenme (*underfitting*) sorunlarına dikkat edilmelidir. Üretken yapay zekâya verilen istem (*prompt*) açık olmalı ve gerekli bilgileri içermelidir.
 
-Eğitim verileri farklı türde normal e-postalar ve spam örnekleriyle çeşitlendirilmeli, yeni spam yöntemlerine göre düzenli olarak güncellenmelidir. Kullanıcıların geri bildirimleri de değerlendirilmelidir. Örneğin, bir öğrenci sınav duyurusunu “Spam değil” olarak işaretlediğinde bu bildirim incelenebilir. Hata doğrulanırsa duyuru, eğitim verilerine normal bir e-posta örneği olarak eklenebilir.
+Eğitim verileri farklı türde normal e-postalar ve spam örnekleriyle çeşitlendirilmeli, yeni spam yöntemlerine göre düzenli olarak güncellenmelidir. Kullanıcıların geri bildirimleri de değerlendirilmelidir.
 
 ## 4. Bu sistemde insan kontrolü neden önemlidir?
 
