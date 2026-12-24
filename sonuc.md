@@ -12,18 +12,16 @@ Model, eğitim verilerini ezberleyip yeni örneklerde hata yapabilir (aşırı �
 
 **Cevabım**
 
-Yüksek güven skoru sonucun kesinlikle doğru olduğunu göstermez. Yapay zeka kullanırken önemli bilgiler teyit ettirilmelidir, yanlış sonuçlar gösterebilir. Modelin tanımadığı veriler olabilir.
+Hayır, yüksek güven skoru sonucun kesinlikle doğru olduğunu göstermez. Model, daha önce karşılaşmadığı türde bir e-postayı yanlış sınıflandırdığı hâlde kararına yüksek bir güven skoru verebilir. Bu nedenle yapay zekânın sunduğu önemli bilgileri güvenilir kaynaklardan doğrulamak gerekir.
 
 ## 3. Yanlış kararların azaltılması için neler yapılabilir?
 
-
 **Cevabım**
 
-Modele tam ve eksiksiz istem (prompt) girilmeye özen gösterilir; modeldeki aşırı öğrenme (overfitting) ve eksik öğrenme (underfitting) sorunlarına dikkat edilir. Veriler, teyit edilerek doğru kabul edilir.
-
+Eğitim verilerinin doğruluğu kontrol edilmeli ve hatalı ya da eksik kayıtlar düzeltilmelidir. Model eğitilirken aşırı öğrenme (*overfitting*) ve yetersiz öğrenme (*underfitting*) sorunlarına dikkat edilmelidir. Üretken yapay zekâya verilen istem (*prompt*) açık olmalı ve gerekli bilgileri içermelidir.
 
 ## 4. Bu sistemde insan kontrolü neden önemlidir?
 
 **Cevabım**
 
-Bu sistemde insan kontrolü; teyit edilmemiş bir bilgiyi kesin doğru olarak kabul edemeyeceğimiz ve tek başına güvenilir bir kaynak sayılamayacağı için önemlidir. İnsan kontrolü sayesinde hatalar önlenebilir, eksikler giderilebilir ve yanlış sonuçlar kontrol sonrası düzeltilebilir.
+Yapay zekânın verdiği kararı doğrulamadan kesin olarak kabul edemeyiz. İnsan kontrolü, özellikle kararsız kalınan durumlarda önemlidir. İletiyi inceleyen kişi, gönderenin kimliğini ve mesajın içeriğini kontrol ederek sistemin yanlış sınıflandırdığı e-postaları fark edebilir ve bu hataları düzeltebilir.

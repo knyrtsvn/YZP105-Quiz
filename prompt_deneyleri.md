@@ -8,7 +8,7 @@
 
 ## 2. İyileştirilmiş prompt
 
-> Bir üniversitenin e-posta filtresi için sana vereceğim e-postayı değerlendir. Gönderen ileticiyi de göz önünde bulundur. İletide hangi işlemin istendiğine, aciliyet ifadesine, kişisel bilgi talebine ve mesajın nasıl doğrulanabileceğine bak. “Spam”, “Normal” veya yeterli bilgi yoksa “İnsan kontrolü” kararlarından birini seç. Kararını metinden iki somut ipucuyla açıkla. Gerekirse hangi bilginin doğrulanması gerektiğini belirt.
+> Bir üniversitenin e-posta filtresi için sana vereceğim e-postayı değerlendir. E-postayı gönderen kişiyi veya kurumu da göz önünde bulundur. İletide hangi işlemin istendiğine, aciliyet ifadesine, kişisel bilgi talebine ve mesajın nasıl doğrulanabileceğine bak. “Spam”, “Normal” veya yeterli bilgi yoksa “İnsan kontrolü” kararlarından birini seç. Kararını metinden iki somut ipucuyla açıkla. Gerekirse hangi bilginin doğrulanması gerektiğini belirt.
 
 ## 3. Kurgusal e-postalar ve yapay zekânın yanıtları
 
